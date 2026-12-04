@@ -32,7 +32,7 @@ ThisBuild / developers := List(
 
 // Both Fortemate libraries are public Maven Central artifacts; no repository credentials are required.
 val DiceChessEngineVersion     = "0.18.4"
-val DiceChessBotRuntimeVersion = "2.0.0"
+val DiceChessBotRuntimeVersion = "2.0.1"
 // ONNX Runtime version as documented by the engine: https://fortemate.github.io/dicechess-engine/artifacts/
 val OnnxRuntimeVersion = "1.32.0"
 val CirceVersion       = "0.14.17"
