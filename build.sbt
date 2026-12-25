@@ -36,7 +36,7 @@ val DiceChessBotRuntimeVersion = "3.1.0"
 // ONNX Runtime version as documented by the engine: https://fortemate.github.io/dicechess-engine/artifacts/
 val OnnxRuntimeVersion = "1.32.0"
 val CirceVersion       = "0.14.17"
-val MunitVersion       = "1.3.6"
+val MunitVersion       = "1.3.7"
 
 lazy val testAll = taskKey[Unit]("Run every test, while allowing an empty bootstrap project")
 
